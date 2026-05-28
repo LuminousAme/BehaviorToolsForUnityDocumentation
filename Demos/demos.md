@@ -1,12 +1,12 @@
-# Behavior Tools For Unity Demos
+# Behavior Tools Demos
 
 ## Overview
 
-Behavior Tools For Unity comes with a handful of demos to show off a variety of features avaiable to you. Each of the demos makes use of at least one behavior graph that will be listed under it's respective section below.
+Behavior Tools comes with a handful of demos to show off a variety of features avaiable to you. Each of the demos makes use of at least one behavior graph that will be listed under it's respective section below.
 
 Some demos have additional regular MonoBehaviour scripts to implement demo specific functionality and/or show how MonoBehaviour scripts and Behavior graphs can be combined. Links to further documentation for these scripts can be found under the section below for the demo each script is used in. 
 
-**Note:** These demos are designed to be relatively simple and easy to understand examples of what can be accomplished with Behavior Graphs and Behavior Tools For Unity to give you a place to start with the tool, far more complex behaviors can be achieved with larger and more complex graphs. 
+**Note:** These demos are designed to be relatively simple and easy to understand examples of what can be accomplished with Behavior Graphs and Behavior Tools to give you a place to start with the tool, far more complex behaviors can be achieved with larger and more complex graphs. 
 
 ## Demos List
 
@@ -24,7 +24,7 @@ Some demos have additional regular MonoBehaviour scripts to implement demo speci
 
 ![Screenshot of the Find and Destroy Demo Scene with the hunter moving towards a hider on the right side of the mini-maze map](../Resources/FindAndDestroy.png)
 
-Available from the `Assets/BehaviorToolsForUnity/Demos/Find And Destroy` folder, the Find And Destroy demo shows how to use a variety of key capabilities of Behavior Tools For Unity including how to have your agents detect other game objects, how to navigate around a maze-like environment using Nav Meshs, and how to send information from regular MonoBehaviour scripts to your agents' behavior graphs. 
+Available from the `Assets/BehaviorTools/Demos/Find And Destroy` folder, the Find And Destroy demo shows how to use a variety of key capabilities of Behavior Tools including how to have your agents detect other game objects, how to navigate around a maze-like environment using Nav Meshs, and how to send information from regular MonoBehaviour scripts to your agents' behavior graphs. 
 
 When you open the Find And Destroy scene you'll be greeted by a red capsule agent with a white block face in a small maze-like environment with a nav mesh generated. This red agent is called the Hunter in the hierarchy and it has among others a component called Behavior Agent attached, this is the component that allows the hunter to run the behavior graph supplied in the component. 
 
@@ -34,7 +34,7 @@ After a short time green agents called Hiders will begin spawning at random poin
 
 ### Hunter Behavior Graph
 
-The hunter is controlled by it's own behavior graph called `Hunter Behavior Graph` which can be found in the same `Assets/BehaviorToolsForUnity/Demos/Find And Destroy` folder as the scene. This is the same behavior graph that is referenced in the hunter's behavior agent component. 
+The hunter is controlled by it's own behavior graph called `Hunter Behavior Graph` which can be found in the same `Assets/BehaviorTools/Demos/Find And Destroy` folder as the scene. This is the same behavior graph that is referenced in the hunter's behavior agent component. 
 
 Hunter Behavior Graph is split into 3 sections each of which begins with an `On Start` node. 
 
@@ -62,7 +62,7 @@ You can read the sticky note comments throughout the demo to read more about how
 
 ### Scripts
 
-There are only 2 things in Find And Destroy that are not handled by the hunter's behavior graph: Reading the mouse input to set the mouse target in the behavior graph, and spawning the hiders at random locations in the environment. These are both handled by traditional MonoBehavior scripts which can be found in the `Assets/BehaviorToolsForUnity/Demos/Find And Destroy/Scripts` folder. Below are links to the documentation for both scripts.
+There are only 2 things in Find And Destroy that are not handled by the hunter's behavior graph: Reading the mouse input to set the mouse target in the behavior graph, and spawning the hiders at random locations in the environment. These are both handled by traditional MonoBehavior scripts which can be found in the `Assets/BehaviorTools/Demos/Find And Destroy/Scripts` folder. Below are links to the documentation for both scripts.
 
 1. [Set Mouse Target](Scripts/Find%20And%20Destroy/SetMouseTarget.md) the script responsible for reading mouse input and setting the mouse target for the hunter, this script can be found attached to the hunter alongside the Behavior Agent component. 
 
@@ -72,7 +72,7 @@ There are only 2 things in Find And Destroy that are not handled by the hunter's
 
 ![Screenshot of the Wall Attack Demo Scene with two large groups of attackers approaching the wall and different defenders shooting at different attacker groups with an attacker at the front of each group being destroyed](../Resources/WallAttack.png)
 
-Available from the `Assets/BehaviorToolsForUnity/Demos/Wall Attack` folder, the Wall Attack demo showcases how you can create a simple but still fairly complete scene using nothing but the nodes and gizmos from Behavior Tools For Unity and a few different behavior graphs, no custom scripts required. 
+Available from the `Assets/BehaviorTools/Demos/Wall Attack` folder, the Wall Attack demo showcases how you can create a simple but still fairly complete scene using nothing but the nodes and gizmos from Behavior Tools and a few different behavior graphs, no custom scripts required. 
 
 When you open the Wall Attack scene you'll find a wall lined with blue soldiers called defenders, in front of the wall there are a variety of obstacles with some gaps between them creating paths. You'll notice a navmesh has already been generated around the obstacles and there are additionally two cube shaped gizmos. One red one showing the area where attackers will spawn, and one yellow one showing where the defenders will shoot.
 
@@ -140,7 +140,7 @@ As with all other graphs the sticky notes provide more details.
 
 ![Screenshot of the Racetrack Demo Scene with the car rounding a corner](../Resources/RaceTrack.png)
 
-Available from the `Assets/BehaviorToolsForUnity/Demos/Racetrack` folder The final of the demo scenes is a simple car on a racetrack scene, designed to show how to use the context steering behaviors alongside the patrol node to create a simple steering behavior system where the a car moves along a track. 
+Available from the `Assets/BehaviorTools/Demos/Racetrack` folder The final of the demo scenes is a simple car on a racetrack scene, designed to show how to use the context steering behaviors alongside the patrol node to create a simple steering behavior system where the a car moves along a track. 
 
 Upon running the game you'll find the car begins forward, with the camera parented to it you follow the car as it makes its way around the track repeating infinite loops.
 

@@ -1,4 +1,4 @@
-# Behavior Tools For Unity BlackboardSyncObject
+# Behavior Tools BlackboardSyncObject
 
 An abstract base class used to automatically synchronize the values in gizmos and the blackboard for the behavior agent associated with the gizmo. 
 

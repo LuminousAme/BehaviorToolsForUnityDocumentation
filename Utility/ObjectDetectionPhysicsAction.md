@@ -1,11 +1,11 @@
-# Behavior Tools For Unity ObjectDetectionPhysicsAction
+# Behavior Tools ObjectDetectionPhysicsAction
 
 An abstract node action class used as a parent class for all the Object Detection Physics3D and Physics2D nodes to capture common variables and functionality they all use such as the layers to detect on, whether or not detected objects should have a specific tag, and the agent transform to use as the origin of the detection.
 
 ## Variables
 Note: all the variables here are blackboard variables assignable from the inspector or story of the child class nodes that derive from this class.
 
-Additional Note: Behavior Tools For Unity uses lists of integers in place of layermasks because the Unity behavior package it is build on top does not support making layer masks blackboard variable.
+Additional Note: Behavior Tools uses lists of integers in place of layermasks because the Unity behavior package it is build on top does not support making layer masks blackboard variable.
 
 |Variable|Type|Summary|
 |---|---|---|

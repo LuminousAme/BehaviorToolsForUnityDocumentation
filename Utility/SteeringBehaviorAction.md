@@ -1,4 +1,4 @@
-# Behavior Tools For Unity SteeringBehaviorAction
+# Behavior Tools SteeringBehaviorAction
 
 An abstract node action class used as a parent for the steering behavior nodes.
 

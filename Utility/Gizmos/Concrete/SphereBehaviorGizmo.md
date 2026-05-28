@@ -1,4 +1,4 @@
-# Behavior Tools For Unity SphereBehaviorGizmo
+# Behavior Tools SphereBehaviorGizmo
 
 A behavior gizmo in the shape of a sphere centered on the object it is attached to with a radius that can be automatically synced to float variables in an agent's blackboard. 
 

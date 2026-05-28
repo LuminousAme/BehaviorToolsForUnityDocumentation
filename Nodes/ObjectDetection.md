@@ -1,4 +1,4 @@
-# Behavior Tools For Unity Object Detection Nodes
+# Behavior Tools Object Detection Nodes
 
 A series of nodes that allow you to detect and filter out a variety of other objects of interest in the scene.
 

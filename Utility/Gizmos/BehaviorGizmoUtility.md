@@ -1,4 +1,4 @@
-# Behavior Tools For Unity BehaviorGizmoUtility
+# Behavior Tools BehaviorGizmoUtility
 
 A static utility class for rendering some of the behavior gizmos. 
 

@@ -1,4 +1,4 @@
-# Behavior Tools For Unity CapsuleBehaviorGizmo
+# Behavior Tools CapsuleBehaviorGizmo
 
 A behavior gizmo in the shape of a capsule centered on the object it is attached to with a radius and height that can be automatically synced to float variables in an agent's blackboard. 
 

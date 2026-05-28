@@ -1,4 +1,4 @@
-# Behavior Tools For Unity Math Nodes
+# Behavior Tools Math Nodes
 
 A series of nodes that perform a variety of mathematical operations. 
 

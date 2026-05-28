@@ -1,4 +1,4 @@
-# Behavior Tools For Unity Feel Integration: Nodes
+# Behavior Tools Feel Integration: Nodes
 
 A series of nodes that allow for controlling an MMF_Player to play feedback and juice.
 

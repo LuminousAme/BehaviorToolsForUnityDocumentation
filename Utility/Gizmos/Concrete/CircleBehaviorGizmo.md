@@ -1,4 +1,4 @@
-# Behavior Tools For Unity CircleBehaviorGizmo
+# Behavior Tools CircleBehaviorGizmo
 
 A behavior gizmo in the shape of a circle centered on the object it is attached to with a radius that can be automatically synced to float variables in an agent's blackboard. 
 

@@ -1,4 +1,4 @@
-# Behavior Tools For Unity Camera Nodes
+# Behavior Tools Camera Nodes
 
 A series of nodes that allow your agent to interact with cameras.
 

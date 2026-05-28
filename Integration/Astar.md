@@ -1,6 +1,6 @@
-# Behavior Tools For Unity A* Pathfinding Project Integration
+# Behavior Tools A* Pathfinding Project Integration
 
-This is the documentation for the Behavior Tools For Unity Integration with the A* Pathfinding Project: [Website Link](https://arongranberg.com/astar/), or [Asset Store Link For Pro Version](https://assetstore.unity.com/packages/tools/behavior-ai/a-pathfinding-project-pro-87744). 
+This is the documentation for the Behavior Tools Integration with the A* Pathfinding Project: [Website Link](https://arongranberg.com/astar/), or [Asset Store Link For Pro Version](https://assetstore.unity.com/packages/tools/behavior-ai/a-pathfinding-project-pro-87744). 
 
 This integration is meant to provide nodes which act as variants of the 3 main Navigation+ nodes that use the A* Pathing Project instead of Unity’s built in NavMeshs to offer both full 2D pathfinding support as well as the other improved features of the A* Pathfinding Project (both Free and Pro versions) for both 2 and 3D games. 
 

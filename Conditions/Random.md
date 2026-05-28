@@ -1,4 +1,4 @@
-# Behavior Tools For Unity Game Random Conditions
+# Behavior Tools Game Random Conditions
 
 Conditions that allow you to control the flow of the graph based on random chance.
 

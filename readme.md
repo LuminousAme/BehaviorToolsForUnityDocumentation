@@ -1,10 +1,10 @@
-# Behavior Tools For Unity Documentation
+# Behavior Tools Documentation
 
-![Behavior Tools For Unity Logo](Resources/BehaviorToolsLogo.png)
+![Behavior Tools Logo](Resources/BehaviorToolsLogo.png)
 
-## What is Behavior Tools For Unity?
+## What is Behavior Tools?
 
-Behavior Tools for Unity is a collection of ready-to-use visual scripting nodes for designing and running all the logic your game's NPC, enemies and other behavior AI needs using behavior trees. It features full support for 2D and 3D games. 
+Behavior Tools is a collection of ready-to-use visual scripting nodes for designing and running all the logic your game's NPC, enemies and other behavior AI needs using behavior trees. It features full support for 2D and 3D games. 
 
 It is built on top of the free-to-use [Behavior package](https://docs.unity3d.com/Packages/com.unity.behavior@1.0/manual/index.html) available in Unity 6 but expands upon it considerably with 200 new action nodes (not including integrations with other Asset Store Tools, or any of the 40+ action nodes that already come with the unity Behavior package) from things as simple as basic math operations to things as complex as context steering, detecting other objects in the scene (such as the player or obstacles), and more as well as a variety of other tools to simplify developing your NPC behaviors. 
 
@@ -26,25 +26,25 @@ Focus on deciding how your NPCs think and designing behavior graphs, starting as
 
 ## Contents
 
-The entire asset is contained within the BehaviorToolsForUnity Folder inside of your assets folder. Within that folder you'll find 5 more sub-folders. 
+The entire asset is contained within the BehaviorTools Folder inside of your assets folder. Within that folder you'll find 5 more sub-folders. 
 
-![Image showing the 5 folders within BehaviorToolsForUnity](Resources/FolderStructure.png)
+![Image showing the 5 folders within BehaviorTools](Resources/FolderStructure.png)
 
 **Demos** contains each of the demo scenes that come with the asset showing off various behaviours as well as the associated Behavior Graphs where those behaviors have been designed and which are used to run them. You can read more about the demos in the [demos documentation file](Demos/demos.md).
 
-**Documentation** is where you are now, it includes all of the documentation explaining what is available in Behavior Tools For Unity and how to use it, such as what nodes are available or how the utility functions work. 
+**Documentation** includes all of the documentation explaining what is available in Behavior Tools and how to use it, such as what nodes are available or how the utility functions work. 
 
 **Integrations** contains .unitypackage files for each of the [integrations with other unity tools](#integrations) you can extract these files to access the integrations but ensure you have the associated tools installed first.
 
-**Runtime** contains all of the code included with Behavior tools for Unity, every node, every utility function, and component that can be added to your NPCs is implemented in this folder and its various subfolders. 
+**Runtime** contains all of the code included with Behavior Tools, every node, every utility function, and component that can be added to your NPCs is implemented in this folder and its various subfolders. 
 
 **Vendor** contains a free open-source (MIT Liscened, with liscene information and notice included in the relevant file) script for generating open simplex noise which is used by some of the wandering related nodes in the Navigation+ node category. 
 
 ## Integrations 
 
-Behavior tools for Unity offers seamless integration with the following popular tools from the Unity Asset Store. 
+Behavior Tools offers seamless integration with the following popular tools from the Unity Asset Store. 
 
-In order to access any of the following integration ensure first that you have installed the tool you are integrating with and then go the `Assets/BehaviorToolsForUnity/Integrations` folder and extract the .unitypackage file for the tool you wish to integrate with. 
+In order to access any of the following integration ensure first that you have installed the tool you are integrating with and then go the `Assets/BehaviorTools/Integrations` folder and extract the .unitypackage file for the tool you wish to integrate with. 
 
 1. [A* Pathfinding Project](https://arongranberg.com/astar/) through the included AStar integration unity package and the nodes contained within. [(Unity Asset Store Link)](https://assetstore.unity.com/packages/tools/behavior-ai/a-pathfinding-project-pro-87744)
 
@@ -60,9 +60,9 @@ In order to access any of the following integration ensure first that you have i
 
 ## Nodes
 
-The node libraries are the core of Behavior Tools For Unity. You design your AI and NPC behaviors by connecting different types of nodes from branching nodes, control flow nodes, and most importantly action nodes inside of a behavior graph. While Unity provides a handful of nodes free with the behavior package Behavior Tools For Unity expands this collection extensively. 
+The node libraries are the core of Behavior Tools. You design your AI and NPC behaviors by connecting different types of nodes from branching nodes, control flow nodes, and most importantly action nodes inside of a behavior graph. While Unity provides a handful of nodes free with the behavior package Behavior Tools For Unity expands this collection extensively. 
 
-The following libraries of behavior graph nodes are included in Behavior Tools For Unity, click on any library link below to visit its specific documentation and see what nodes are included. 
+The following libraries of behavior graph nodes are included in Behavior Tools, click on any library link below to visit its specific documentation and see what nodes are included. 
 
 1. [**Animation:**](Nodes/Animation.md) A series of nodes for interacting with unity’s animator component.
 
@@ -94,9 +94,9 @@ The following libraries of behavior graph nodes are included in Behavior Tools F
 
 ## Conditions
 
-The condition libraries are a series of conditional operations that Behavior Tools For Unity adds. They can be used alongside the built-in Conditional Guard or Conditional Branch nodes ([see Unity's own documentation here](https://docs.unity3d.com/Packages/com.unity.behavior@1.0/manual/conditional-node.html#conditional-branch)) to create behaviors that vary depending on wheter each condition is or isn't true.
+The condition libraries are a series of conditional operations that Behavior Tools adds. They can be used alongside the built-in Conditional Guard or Conditional Branch nodes ([see Unity's own documentation here](https://docs.unity3d.com/Packages/com.unity.behavior@1.0/manual/conditional-node.html#conditional-branch)) to create behaviors that vary depending on wheter each condition is or isn't true.
 
-The following condition libraries are included with Behavior Tools For Unity, click on any library link below to visit it's specific documentation.
+The following condition libraries are included with Behavior Tools, click on any library link below to visit it's specific documentation.
 
 1. [**GameObject:**](Conditions/GameObject.md) conidtions related to the state of a game object.
 
@@ -131,7 +131,7 @@ The following are all the behavior gizmos currently available and links to their
 
 ## Utility
 
-The Utility classes and functions are a variety of tools to simplify the creation and execution of the user-facing sections of Behavior Tools For Unity. You do not have to worry about the utilities if you only care about using Behavior Tools to design AI behaviors in Behavior Graph however if you are curious about how some of the systems are built under the hood or wish to build some of your own custom nodes and tools using the Behavior Tools for Unity utility classes you can access them from the documentation links below. 
+The Utility classes and functions are a variety of tools to simplify the creation and execution of the user-facing sections of Behavior Tools. You do not have to worry about the utilities if you only care about using Behavior Tools to design AI behaviors in Behavior Graph however if you are curious about how some of the systems are built under the hood or wish to build some of your own custom nodes and tools using the Behavior Tools utility classes you can access them from the documentation links below. 
 
 1. [**BlackboardSyncObject:**](Utility/Gizmos/BlackboardSyncObject.md) An abstract base class used to automatically synchronize the values in gizmos and the blackboard for the behavior agent associated with the gizmo. Can be found in the Gizmos subfolder.
 

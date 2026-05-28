@@ -1,4 +1,4 @@
-# Behavior Tools For Unity: Demos/Find And Destroy/Scripts: SetMouseTarget
+# Behavior Tools: Demos/Find And Destroy/Scripts: SetMouseTarget
 
 The script responsible for reading mouse input and setting the mouse target for the hunter, this script can be found attached to the hunter alongside the Behavior Agent component. 
 

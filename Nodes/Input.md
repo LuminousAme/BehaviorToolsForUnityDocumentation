@@ -1,4 +1,4 @@
-# Behavior Tools For Unity Input Nodes
+# Behavior Tools Input Nodes
 
 A series of nodes that allow you to control your agent via Unity’s new input system.
 

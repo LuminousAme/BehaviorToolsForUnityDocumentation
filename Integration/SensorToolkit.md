@@ -1,6 +1,6 @@
-# Behavior Tools For Unity SensorToolkit 2 Integration
+# Behavior Tools SensorToolkit 2 Integration
 
-This is the documentation for the Behavior Tools For Unity Integration with SensorToolkit 2: [Website Link](https://micosmo.com/sensortoolkit2/), or [Asset Store Link](https://assetstore.unity.com/packages/tools/behavior-ai/sensortoolkit-2-205336). 
+This is the documentation for the Behavior Tools Integration with SensorToolkit 2: [Website Link](https://micosmo.com/sensortoolkit2/), or [Asset Store Link](https://assetstore.unity.com/packages/tools/behavior-ai/sensortoolkit-2-205336). 
 
 This integration offers a series of nodes meant to interface with SensorToolkit 2 for a wide variety of more efficient options for physics querying, object detection, and context steering. 
 

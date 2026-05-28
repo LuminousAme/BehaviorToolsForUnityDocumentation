@@ -1,4 +1,4 @@
-# Behavior Tools For Unity Boolean Nodes
+# Behavior Tools Boolean Nodes
 
 A series of nodes to perform basic boolean operations.
 

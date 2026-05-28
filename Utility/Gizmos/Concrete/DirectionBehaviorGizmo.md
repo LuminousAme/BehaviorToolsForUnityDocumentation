@@ -1,4 +1,4 @@
-# Behavior Tools For Unity DirectionBehaviorGizmo
+# Behavior Tools DirectionBehaviorGizmo
 
 A behavior gizmo in the shape of a line coming out of the object it is attached to, with a distance and direction that can be automatically synced to vector3 and float variables respectively in an agent's blackboard. 
 

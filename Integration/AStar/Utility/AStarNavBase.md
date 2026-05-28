@@ -1,4 +1,4 @@
-# Behavior Tools For Unity A* Pathfinding Project Integration: AStarNavBase
+# Behavior Tools A* Pathfinding Project Integration: AStarNavBase
 
 An abstract node action class used as a parent for the 3 A* nodes.
 

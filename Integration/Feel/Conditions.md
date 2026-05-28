@@ -1,4 +1,4 @@
-# Behavior Tools For Unity Feel Integration: Conditions
+# Behavior Tools Feel Integration: Conditions
 
 A series of conditions to branch or alter the flow of your Behavior Graph based on the status of an MMF_Player. 
 

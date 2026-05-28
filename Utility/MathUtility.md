@@ -1,4 +1,4 @@
-# Behavior Tools For Unity Math Utility
+# Behavior Tools Math Utility
 
 The utility class used to simplify data validation and error checking within the Math node library.
 

@@ -1,4 +1,4 @@
-# Behavior Tools For Unity RectangleBehaviorGizmo
+# Behavior Tools RectangleBehaviorGizmo
 
 A behavior gizmo in the shape of a rectnagle centered on the object it is attached to with a size that can be automatically synced to vector2 variables in an agent's blackboard. 
 

@@ -1,4 +1,4 @@
-# Behavior Tools For Unity A* Pathfinding Project Integration: Nodes
+# Behavior Tools A* Pathfinding Project Integration: Nodes
 
 A series of nodes that allow for agents to navigate through both 2D and 3D scenes using the A* Pathfinding Project. These nodes also integrate well with the Steering Behavior and Context Steering Subsections of Navigation+.
 

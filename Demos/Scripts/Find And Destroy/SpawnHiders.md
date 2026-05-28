@@ -1,4 +1,4 @@
-# Behavior Tools For Unity: Demos/Find And Destroy/Scripts: Spawn Hiders
+# Behavior Tools: Demos/Find And Destroy/Scripts: Spawn Hiders
 
 The script responsible for spawning hiders on the nav mesh where the hunter can get to them. It is attached to the "Hiders" game object in the inspector.
 

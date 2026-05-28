@@ -1,8 +1,8 @@
-# Behavior Tools For Unity Resource Nodes
+# Behavior Tools Resource Nodes
 
 A series of nodes that allow you to interact with other resources in the project or scene.
 
-**Note**: Many of the nodes in the Action/Resource category are acutally provided by Unity directly through the behavior package. This documentation only includes the nodes that Behavior Tools for Unity adds to the resource category. To see the nodes that came with Unity's Behavior package itself see unity's own documentation: https://docs.unity3d.com/Packages/com.unity.behavior@1.0/manual/node-types.html.
+**Note**: Many of the nodes in the Action/Resource category are acutally provided by Unity directly through the behavior package. This documentation only includes the nodes that Behavior Tools adds to the resource category. To see the nodes that came with Unity's Behavior package itself see unity's own documentation: https://docs.unity3d.com/Packages/com.unity.behavior@1.0/manual/node-types.html.
 
 Categories
 ---

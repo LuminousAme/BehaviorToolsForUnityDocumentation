@@ -1,4 +1,4 @@
-# Behavior Tools For Unity Object Filtering Conditions
+# Behavior Tools Object Filtering Conditions
 
 A series of conditions that allow you to vary the behavior of your agents and control the flow of the graph based on filtering objects from a list.
 

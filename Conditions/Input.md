@@ -1,4 +1,4 @@
-# Behavior Tools For Unity Input Conditions
+# Behavior Tools Input Conditions
 
 A series of conditions that allow you to vary the behavior of your agents and control the flow of the graph using the new input system.
 

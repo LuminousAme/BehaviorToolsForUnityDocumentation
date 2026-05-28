@@ -1,4 +1,4 @@
-# Behavior Tools For Unity VisibilityCheckBehaviorGizmo
+# Behavior Tools VisibilityCheckBehaviorGizmo
 
 A behavior gizmo in the shape of a visibility check area with a direction, distance, and minAlignment that can be automatically synced with vector3, and float blackboard variables respectively. 
 

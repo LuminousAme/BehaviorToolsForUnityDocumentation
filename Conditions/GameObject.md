@@ -1,4 +1,4 @@
-# Behavior Tools For Unity Game Object Conditions
+# Behavior Tools Game Object Conditions
 
 A series of conditions that allow you to vary the behavior of your agents and control the flow of the graph based on game object information.
 

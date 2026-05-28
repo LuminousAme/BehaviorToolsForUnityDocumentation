@@ -1,4 +1,4 @@
-# Behavior Tools For Unity BehaviorGizmo
+# Behavior Tools BehaviorGizmo
 
 An abstract base class for all the gizmos that automatically sync variables with a behavior agent’s blackboard, this class automatically handles the syncing of all SyncedBlackboard variables in its subclasses using reflection. 
 

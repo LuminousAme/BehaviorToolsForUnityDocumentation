@@ -1,11 +1,11 @@
-# Behavior Tools For Unity VisibilityCheck2DObjectDetectionAction
+# Behavior Tools VisibilityCheck2DObjectDetectionAction
 
 An abstract node action class used as parent class for the two 2D visibility check object detection nodes.
 
 ## Variables
 Note: all the variables here are blackboard variables assignable from the inspector or story of the child class nodes that derive from this class.
 
-Additional Note: Behavior Tools For Unity uses lists of integers in place of layermasks because the Unity behavior package it is build on top does not support making layer masks blackboard variable.
+Additional Note: Behavior Tools uses lists of integers in place of layermasks because the Unity behavior package it is build on top does not support making layer masks blackboard variable.
 
 |Variable|Type|Summary|
 |---|---|---|

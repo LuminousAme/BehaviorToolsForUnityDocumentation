@@ -1,10 +1,10 @@
-# Behavior Tools For Unity Navigation+ Nodes
+# Behavior Tools Navigation+ Nodes
 
 A series of nodes that allow for agents to navigate through both 2D and 3D scenes.
 
 **Note**: Unity provides it's own navigation nodes through the behaviour graph the documentation for which you can see [here](https://docs.unity3d.com/Packages/com.unity.behavior@1.0/manual/node-types.html) however unity's own navigation nodes do not handle movement on any-axis other than XZ. Do not dynamically update the speed on the navMeshAgent if you have a blackboard variable that is changing from another script, nor any way to just get a desired velocity (to use in for example context steering) 
 
-The Navigation+ nodes from behavior tools for Unity aims to provide alternate nodes for navigation that solve for those additional use cases, in addition to adding new navigation options like context steering. 
+The Navigation+ nodes from Behavior Tools aims to provide alternate nodes for navigation that solve for those additional use cases, in addition to adding new navigation options like context steering. 
 
 Categories
 ---

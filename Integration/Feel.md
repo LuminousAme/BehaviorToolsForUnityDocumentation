@@ -1,6 +1,6 @@
-# Behavior Tools For Unity Feel Integration
+# Behavior Tools Feel Integration
 
-This is the documentation for the Behavior Tools For Unity Integration with Feel: [Website Link](https://feel.moremountains.com/), or [Asset Store Link](https://assetstore.unity.com/packages/tools/particles-effects/feel-183370). 
+This is the documentation for the Behavior Tools Integration with Feel: [Website Link](https://feel.moremountains.com/), or [Asset Store Link](https://assetstore.unity.com/packages/tools/particles-effects/feel-183370). 
 
 This integration offers a series of nodes meant to interface with Feel to offer easy to implement juice to your NPC behaviors.
 

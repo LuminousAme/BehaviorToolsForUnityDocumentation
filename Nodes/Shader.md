@@ -1,4 +1,4 @@
-# Behavior Tools For Unity Shader Nodes
+# Behavior Tools Shader Nodes
 
 A series of nodes for interacting with shader properties.
 

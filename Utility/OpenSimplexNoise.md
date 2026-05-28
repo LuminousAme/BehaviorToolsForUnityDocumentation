@@ -1,4 +1,4 @@
-# Behavior Tools For Unity OpenSimplexNoise
+# Behavior Tools OpenSimplexNoise
 
 A simple static class to get open simplex noise values, with options to set the seed and frequency of the noise, it also lazily initializes the noise generator so it won’t take up space in memory if it isn’t used.  
 

@@ -1,4 +1,4 @@
-# Behavior Tools For Unity SyncedBlackbaordVariable
+# Behavior Tools SyncedBlackbaordVariable
 
 A generic class used for specific values that are synchronized between gizmos and behavior graph blackboards, inherits from BlackboardSyncObject. 
 

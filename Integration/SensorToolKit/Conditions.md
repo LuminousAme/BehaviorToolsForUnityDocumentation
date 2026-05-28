@@ -1,4 +1,4 @@
-# Behavior Tools For Unity SensorToolkit 2 Integration: Conditions
+# Behavior Tools SensorToolkit 2 Integration: Conditions
 
 A series of conditions to branch or alter the flow of your Behavior Graph based on information from sensors.
 

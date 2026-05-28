@@ -1,4 +1,4 @@
-# Behavior Tools For Unity GameObject Nodes
+# Behavior Tools GameObject Nodes
 
 A series of nodes for interacting with game objects.
 

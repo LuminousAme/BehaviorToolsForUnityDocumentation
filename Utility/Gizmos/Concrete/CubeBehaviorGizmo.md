@@ -1,4 +1,4 @@
-# Behavior Tools For Unity CubeBehaviorGizmo
+# Behavior Tools CubeBehaviorGizmo
 
 A behavior gizmo in the shape of a cube centered on the object it is attached to with a half extends that can be automatically synced to vector3 variables in an agent's blackboard. 
 

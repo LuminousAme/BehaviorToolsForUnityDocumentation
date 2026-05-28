@@ -1,4 +1,4 @@
-# Behavior Tools For Unity Varoab;e Conditions
+# Behavior Tools Variable Conditions
 
 Conditions to control the flow of the graph based on variable values.
 

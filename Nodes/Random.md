@@ -1,4 +1,4 @@
-# Behavior Tools For Unity Random Nodes
+# Behavior Tools Random Nodes
 
 A series of nodes to act as random generation for numbers and other data. 
 

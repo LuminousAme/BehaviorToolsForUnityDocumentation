@@ -1,4 +1,4 @@
-# Behavior Tools For Unity ObjectDetectionPhysicsAction
+# Behavior Tools ObjectDetectionPhysicsAction
 
 An abstract node action class used as a parent for the 3 base Navigation+ nodes.
 

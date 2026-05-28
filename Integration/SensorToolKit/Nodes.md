@@ -1,4 +1,4 @@
-# Behavior Tools For Unity SensorToolkit 2 Integration: Nodes
+# Behavior Tools SensorToolkit 2 Integration: Nodes
 
 A series of nodes that allow for pulsing the sensor, getting information about what a sensor has detected, and using context steering through sensorToolkit 2.
 
