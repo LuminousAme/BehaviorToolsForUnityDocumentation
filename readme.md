@@ -2,6 +2,8 @@
 
 ![Behavior Tools Logo](Resources/BehaviorToolsLogo.png)
 
+[Available Now On The Unity Asset Store](https://assetstore.unity.com/packages/tools/behavior-ai/behavior-tools-for-unity-371882)
+
 ## What is Behavior Tools?
 
 Behavior Tools is a collection of ready-to-use visual scripting nodes for designing and running all the logic your game's NPC, enemies and other behavior AI needs using behavior trees. It features full support for 2D and 3D games. 
